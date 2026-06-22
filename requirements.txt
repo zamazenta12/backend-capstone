@@ -1,0 +1,22 @@
+# ==========================================
+# DEPENDENSI BACKEND: PYTHON 3.13 COMPATIBLE
+# ==========================================
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# JWT Authentication
+# CATATAN: python-jose TIDAK kompatibel dengan Python 3.13 (deprecated API).
+# Gunakan PyJWT >= 2.8 yang aktif dirawat dan kompatibel penuh dengan Python 3.13.
+PyJWT>=2.9.0
+cryptography>=43.0.0
+
+# Supabase Client
+supabase>=2.9.0
+
+# Image Processing
+pillow>=11.0.0
+
+# Environment Variables
+python-dotenv>=1.0.1
